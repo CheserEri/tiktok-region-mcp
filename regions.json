@@ -1,0 +1,47 @@
+{
+  "jp": {
+    "name": "日本",
+    "locale": "ja-JP",
+    "language": "ja",
+    "timezone": "Asia/Tokyo",
+    "miui_region": "JP",
+    "exit_country": "Japan",
+    "sim": { "mcc": "440", "mnc": "10", "carrier": "NTT docomo" }
+  },
+  "us": {
+    "name": "美国",
+    "locale": "en-US",
+    "language": "en",
+    "timezone": "America/New_York",
+    "miui_region": "US",
+    "exit_country": "United States",
+    "sim": { "mcc": "310", "mnc": "260", "carrier": "T-Mobile" }
+  },
+  "sg": {
+    "name": "新加坡",
+    "locale": "en-SG",
+    "language": "en",
+    "timezone": "Asia/Singapore",
+    "miui_region": "SG",
+    "exit_country": "Singapore",
+    "sim": { "mcc": "525", "mnc": "01", "carrier": "Singtel" }
+  },
+  "uk": {
+    "name": "英国",
+    "locale": "en-GB",
+    "language": "en",
+    "timezone": "Europe/London",
+    "miui_region": "GB",
+    "exit_country": "United Kingdom",
+    "sim": { "mcc": "234", "mnc": "15", "carrier": "Vodafone UK" }
+  },
+  "hk": {
+    "name": "中国香港",
+    "locale": "zh-HK",
+    "language": "zh",
+    "timezone": "Asia/Hong_Kong",
+    "miui_region": "HK",
+    "exit_country": "Hong Kong",
+    "sim": { "mcc": "454", "mnc": "00", "carrier": "CSL" }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "tiktok-region": {
+      "command": "python",
+      "args": ["E:\\Code\\Projects\\tiktok-region-mcp\\server.py"],
+      "env": {
+        "ADB_PATH": "E:\\Code\\BuildingSoftWare\\android-sdk\\platform-tools\\adb.exe"
+      }
+    }
+  }
+}
